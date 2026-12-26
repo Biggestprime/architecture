@@ -28,7 +28,7 @@ This platform protects financial and transactional ecosystems by intercepting, s
 
 The **Context Diagram** illustrates how the Fraud Prevention Platform interacts with external users (Risk Analysts, Customers via client channels) and neighboring enterprise domain systems.
 
-```
+```mermaid
 C4Context
     title System Context Diagram - Fraud Prevention & Detection Platform
 
@@ -55,7 +55,7 @@ C4Context
 
 The **Container Diagram** zooms into the two major architectural parts: the **Rule Engine** and the **Data Collection Pipeline**, highlighting the internal data stores, APIs, UI, and processing engines.
 
-```
+```mermaid
 C4Container
     title Container Diagram - Fraud Prevention & Detection Platform
 
